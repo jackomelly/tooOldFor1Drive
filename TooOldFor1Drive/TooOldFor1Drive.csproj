@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>TooOldFor1Drive</RootNamespace>
+    <AssemblyName>TooOldFor1Drive</AssemblyName>
+    <ApplicationIcon>lizard1.ico</ApplicationIcon>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Platforms>AnyCPU</Platforms>
+  </PropertyGroup>
+
+  <!-- No .pdb file in Release builds/publish: not needed for normal use. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="lizard1.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>
